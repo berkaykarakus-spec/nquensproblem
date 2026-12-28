@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 456" width="820" height="456">
+  <rect width="820" height="456" rx="14" fill="#1a1b26" stroke="#2f354d" stroke-width="1.5"/>
+  <!-- Titlebar -->
+  <rect width="820" height="42" rx="14" fill="#16161e"/>
+  <rect y="28" width="820" height="14" fill="#16161e"/>
+  <circle cx="24" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="21" r="6" fill="#27c93f"/>
+  <text x="410" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#7aa2f7">src/NQueens.java — Backtracking Solver</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" xml:space="preserve">
+    <text x="20" y="72" fill="#565f89">59</text>
+    <text x="52" y="72" fill="#565f89">// Backtracking</text>
+
+    <text x="20" y="96" fill="#565f89">60</text>
+    <text x="52" y="96"><tspan fill="#bb9af7">private</tspan> <tspan fill="#7dcfff">boolean</tspan> <tspan fill="#7aa2f7">solve</tspan><tspan fill="#c0caf5">(</tspan><tspan fill="#7dcfff">int</tspan> <tspan fill="#e0af68">row</tspan><tspan fill="#c0caf5">) {</tspan></text>
+
+    <text x="20" y="120" fill="#565f89">62</text>
+    <text x="84" y="120" fill="#565f89">// All queens have been placed</text>
+
+    <text x="20" y="144" fill="#565f89">63</text>
+    <text x="84" y="144"><tspan fill="#bb9af7">if</tspan> <tspan fill="#c0caf5">(row == N) {</tspan></text>
+
+    <text x="20" y="168" fill="#565f89">65</text>
+    <text x="116" y="168"><tspan fill="#7aa2f7">saveStep</tspan><tspan fill="#c0caf5">(</tspan><tspan fill="#9ece6a">&quot;SOLUTION&quot;</tspan><tspan fill="#c0caf5">, </tspan><tspan fill="#ff9e64">-1</tspan><tspan fill="#c0caf5">, </tspan><tspan fill="#ff9e64">-1</tspan><tspan fill="#c0caf5">, </tspan><tspan fill="#9ece6a">&quot;A complete solution has been found!&quot;</tspan><tspan fill="#c0caf5">);</tspan></text>
+
+    <text x="20" y="192" fill="#565f89">67</text>
+    <text x="116" y="192"><tspan fill="#bb9af7">return true</tspan><tspan fill="#c0caf5">;</tspan></text>
+
+    <text x="20" y="216" fill="#565f89">68</text>
+    <text x="84" y="216" fill="#c0caf5">}</text>
+
+    <text x="20" y="240" fill="#565f89">71</text>
+    <text x="84" y="240"><tspan fill="#bb9af7">for</tspan> <tspan fill="#c0caf5">(</tspan><tspan fill="#7dcfff">int</tspan> <tspan fill="#e0af68">col</tspan> <tspan fill="#c0caf5">= </tspan><tspan fill="#ff9e64">0</tspan><tspan fill="#c0caf5">; col &lt; N; col++) {</tspan></text>
+
+    <text x="20" y="264" fill="#565f89">73</text>
+    <text x="116" y="264"><tspan fill="#7aa2f7">saveStep</tspan><tspan fill="#c0caf5">(</tspan><tspan fill="#9ece6a">&quot;TRY&quot;</tspan><tspan fill="#c0caf5">, row, col, </tspan><tspan fill="#9ece6a">&quot;Trying position (&quot;</tspan><tspan fill="#c0caf5"> + row + </tspan><tspan fill="#9ece6a">&quot;, &quot;</tspan><tspan fill="#c0caf5"> + col + </tspan><tspan fill="#9ece6a">&quot;)&quot;</tspan><tspan fill="#c0caf5">);</tspan></text>
+
+    <text x="20" y="288" fill="#565f89">76</text>
+    <text x="116" y="288"><tspan fill="#bb9af7">if</tspan> <tspan fill="#c0caf5">(</tspan><tspan fill="#7aa2f7">isSafe</tspan><tspan fill="#c0caf5">(row, col)) {</tspan></text>
+
+    <text x="20" y="312" fill="#565f89">78</text>
+    <text x="148" y="312"><tspan fill="#c0caf5">board[row][col] = </tspan><tspan fill="#ff9e64">1</tspan><tspan fill="#c0caf5">;</tspan></text>
+
+    <text x="20" y="336" fill="#565f89">80</text>
+    <text x="148" y="336"><tspan fill="#7aa2f7">saveStep</tspan><tspan fill="#c0caf5">(</tspan><tspan fill="#9ece6a">&quot;PLACE&quot;</tspan><tspan fill="#c0caf5">, row, col, </tspan><tspan fill="#9ece6a">&quot;Queen placed successfully.&quot;</tspan><tspan fill="#c0caf5">);</tspan></text>
+
+    <text x="20" y="360" fill="#565f89">83</text>
+    <text x="148" y="360"><tspan fill="#bb9af7">if</tspan> <tspan fill="#c0caf5">(</tspan><tspan fill="#7aa2f7">solve</tspan><tspan fill="#c0caf5">(row + </tspan><tspan fill="#ff9e64">1</tspan><tspan fill="#c0caf5">)) </tspan><tspan fill="#bb9af7">return true</tspan><tspan fill="#c0caf5">;</tspan></text>
+
+    <text x="20" y="384" fill="#565f89">88</text>
+    <text x="148" y="384"><tspan fill="#c0caf5">board[row][col] = </tspan><tspan fill="#ff9e64">0</tspan><tspan fill="#c0caf5">;  </tspan><tspan fill="#565f89">// Backtrack</tspan></text>
+
+    <text x="20" y="408" fill="#565f89">90</text>
+    <text x="148" y="408"><tspan fill="#7aa2f7">saveStep</tspan><tspan fill="#c0caf5">(</tspan><tspan fill="#9ece6a">&quot;BACKTRACK&quot;</tspan><tspan fill="#c0caf5">, row, col, </tspan><tspan fill="#9ece6a">&quot;Dead end! Removing the queen.&quot;</tspan><tspan fill="#c0caf5">);</tspan></text>
+
+    <text x="20" y="432" fill="#565f89">92</text>
+    <text x="116" y="432"><tspan fill="#c0caf5">} </tspan><tspan fill="#bb9af7">else</tspan><tspan fill="#c0caf5"> { </tspan><tspan fill="#7aa2f7">saveStep</tspan><tspan fill="#c0caf5">(</tspan><tspan fill="#9ece6a">&quot;REJECT&quot;</tspan><tspan fill="#c0caf5">, row, col, </tspan><tspan fill="#9ece6a">&quot;This position is not safe.&quot;</tspan><tspan fill="#c0caf5">); }</tspan></text>
+  </g>
+</svg>
